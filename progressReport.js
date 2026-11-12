@@ -28,7 +28,7 @@ writeStatsToReport(stats)
 console.log("Excluded strings:")
 excluded.forEach((item) => {console.log(item);});
 
-printProgress(stats)
+updateReadme(getProgressText(stats))
 
 function progressReport(path, totalStats) {
     writeDirToReport(path);
@@ -113,17 +113,15 @@ function writeStatsToReport(stats) {
     fs.writeFileSync('report.txt', result, {flag:"a"});
 }
 
-function printProgress(stats) {
+function getProgressText(stats) {
     let percentage = stats.wordsTranslated / stats.words;
 
-    let data =
-    `${progressBar(percentage)} **${(100*percentage).toFixed(2)}%**\n` +
+    return `${progressBar(percentage)} **${(100*percentage).toFixed(2)}%**\n` +
     "\n" +
     "|       | Перекладено |  Усього |\n" +
     "|-------|------------:|--------:|\n" +
     `| Рядки |       ${stats.translated} |   ${stats.total} |\n` +
     `| Слова |      ${stats.wordsTranslated} |  ${stats.words} |`
-    console.log("Progress:\n" + data)
 }
 
 function progressBar(progress, length = 20) {
@@ -131,4 +129,10 @@ function progressBar(progress, length = 20) {
     const empty = length - filled;
 
     return "█".repeat(filled) + "░".repeat(empty);
+}
+
+function updateReadme(progress) {
+    let template = fs.readFileSync('README_template.md', 'utf8');
+
+    fs.writeFileSync('README.md', template.replace(/\{progress}/g, progress));
 }
