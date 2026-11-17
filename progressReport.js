@@ -11,7 +11,7 @@ let ignoreStrings = ['en_US','untitled', 'OG', 'UG 2', 'UG', 'Lachsen', 'The Fou
     'autumn-rh.big_turret-quest_naval', 'autumn-fall.ball-backup', 'autumn-rh.boss_turret-quest_navaloooooo', 'final.ele-pillar-cold-old', '222', 'ADLASDKAS\u00d6LDKSA',
     'G', 'B1', 'B2', 'B3', 'B4', 'Megan98', '\\c[1]...!\\c[0]',
     'PuellaDocta', 'WorldWideWeeb', 'ScepticalShield', 'Jeff',
-    'Mon dieu...', 'Très bien!',
+    'Mon dieu...', 'Très bien!', 'Tschau!',
     'player-copy',
     'ERST SCHLITZER!!!', 'Wirbelschlitzer', 'Erstschlag', 'Flammenwirbler', 'Feuersprint', 'Kältewirbler', 'Eisbahn', 'Schockwirbler', 'Donnerpfeil', 'Wellenwirbler', 'Wellenritt', // luke skills
     'Faucon Poing', // emilie skill
